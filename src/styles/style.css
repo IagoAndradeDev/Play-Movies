@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+
+body {
+    background: linear-gradient(25deg, #650fac, rgb(0, 0, 0));
+    font-family: "Montserrat", sans-serif;
+}
+
+.swiper-wrapper {
+    display: flex;
+}
+
+@theme {
+    --animate-entrada: entrada 0.8s ease-out;
+
+    @keyframes entrada {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
