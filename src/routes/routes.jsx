@@ -31,6 +31,9 @@ const router = createBrowserRouter([
         element: <DetalhesSeries />
       }
     ]
+  },
+  {
+    basename: "/Play-Movies"
   }
 ])
 
